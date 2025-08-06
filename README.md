@@ -1,0 +1,1 @@
+# devniox-license-manager
